@@ -1,0 +1,39 @@
+{
+  "contentType": "blog",
+  "title": "Construction Equipment Tracking: Check-Outs, Rentals, Maintenance, and Return Alerts",
+  "slug": "construction-equipment-tracking",
+  "metaTitle": "Construction Equipment Tracking: Rentals and Check-Outs",
+  "metaDescription": "Build a construction equipment tracking workflow for your Buffalo-area crew. Log check-outs, track maintenance holds, and set alerts before rentals are due.",
+  "excerpt": "Track which crew has a tool, who owns the next rental return, and when a maintenance hold blocks dispatch. Use the Equipment Tracking Field List to test the workflow with one owned tool and one rental.",
+  "primaryKeyword": "construction equipment tracking",
+  "secondaryKeywords": [
+    "construction equipment tracking software",
+    "contractor equipment log",
+    "rental return alerts"
+  ],
+  "author": "WNY Business Automation",
+  "publishDate": "2026-11-24",
+  "updatedDate": "2026-11-24",
+  "category": "Equipment and Rentals",
+  "tags": [
+    "Contractors",
+    "Equipment Tracking",
+    "Rentals",
+    "Maintenance",
+    "Western New York"
+  ],
+  "localSeoTarget": "Buffalo and Western New York",
+  "relatedServices": [
+    "intake-to-task-automation"
+  ],
+  "relatedIndustries": [
+    "contractors",
+    "roofing-companies"
+  ],
+  "ctaPath": "/free-workflow-audit#workflow-form",
+  "offer": "Equipment Tracking Field List",
+  "status": "published",
+  "featuredImage": "/assets/blog/2026-11-24-construction-equipment-tracking/featured.webp",
+  "image_alt": "A compact track loader sits in a workshop behind a workbench with a clipboard, keys, and a phone.",
+  "firstLiveAt": null
+}
