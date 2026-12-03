@@ -1,0 +1,37 @@
+{
+  "contentType": "blog",
+  "title": "Contractor Invoice Automation: From Completed Work Order to Payment Reminder",
+  "slug": "contractor-invoice-automation",
+  "metaTitle": "Contractor Invoice Automation Guide for Western New York",
+  "metaDescription": "Build a contractor invoice automation workflow in Western New York: review completed work, send approved invoices, and stop reminders when payments change.",
+  "excerpt": "A practical guide for trade owners, office managers, and bookkeepers: turn completed work into approved invoices, catch delivery and payment exceptions, and know when a person should take over.",
+  "primaryKeyword": "contractor invoice automation",
+  "secondaryKeywords": [
+    "construction invoice automation",
+    "contractor payment reminders",
+    "field service invoicing workflow"
+  ],
+  "author": "WNY Business Automation",
+  "publishDate": "2026-11-17",
+  "updatedDate": "2026-11-17",
+  "category": "Invoicing and Collections",
+  "tags": [
+    "Contractors",
+    "Invoicing",
+    "Payment follow-up",
+    "Western New York"
+  ],
+  "localSeoTarget": "Western New York",
+  "relatedServices": [
+    "intake-to-task-automation"
+  ],
+  "relatedIndustries": [
+    "contractors"
+  ],
+  "ctaPath": "/free-workflow-audit#workflow-form",
+  "offer": "Invoice Readiness Checklist",
+  "status": "published",
+  "featuredImage": "/assets/blog/2026-11-17-contractor-invoice-automation/featured.webp",
+  "image_alt": "A laptop and clipboard on a desk beside a window overlooking a white service van.",
+  "firstLiveAt": null
+}
