@@ -140,6 +140,13 @@ const answers = [
     href: "/answers/do-small-businesses-need-crm-for-automation",
     keywords: ["need CRM", "lead follow-up", "spreadsheet", "CRM automation"],
   },
+  {
+    category: "admin-work",
+    title: "How can a contractor automate employee onboarding and training?",
+    description: "Run onboarding as a checklist from offer acceptance through 90 days: paperwork intake, account setup, shadow shifts, role-based training, and check-ins, while managers keep judgment on people and compliance.",
+    href: "/answers/automate-contractor-employee-onboarding-and-training",
+    keywords: ["employee onboarding automation", "contractor onboarding checklist", "new hire training", "shadow shifts", "30/60/90 reviews", "contractor office workflow"],
+  },
 ];
 
 module.exports = {

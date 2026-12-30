@@ -21,6 +21,7 @@ const EXPECTED = new Set([
   "ai-improve-small-business-employee-productivity",
   "automate-customer-intake-calls-emails-forms",
   "automate-contractor-field-to-office-job-updates",
+  "automate-contractor-employee-onboarding-and-training",
 ]);
 const FORBIDDEN = [
   /(?:we|wny business automation) (?:will )?guarantee(?:s|d)? (?:revenue|roi|rankings?|results?|savings?)/i,
